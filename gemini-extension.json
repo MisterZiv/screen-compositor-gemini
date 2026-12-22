@@ -1,0 +1,14 @@
+{
+  "name": "screen-compositor",
+  "version": "1.0.0",
+  "description": "Replace a green phone, laptop or TV screen in a filmed video with your own screen recording. Nothing is generated.",
+  "mcpServers": {
+    "screen-compositor": {
+      "httpUrl": "https://screencompositor.app/api/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
